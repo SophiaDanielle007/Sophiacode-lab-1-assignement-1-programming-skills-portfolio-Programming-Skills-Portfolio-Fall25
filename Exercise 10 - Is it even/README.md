@@ -7,3 +7,15 @@ Write a program that tests if a value is even or odd. Follow the instructions ou
 * The entered number should be passed to a function that determines if the value is even or odd.
 * The function should return a message indicating whether the number is even or odd.
 * The message returned by the function should be printed from within the main function.
+
+def main():
+    num=int(input("Enter a number: "))
+    is_it_Even(num)
+
+def is_it_Even(number):
+    if (number%2)==0:
+        print("The number is even")
+    else:
+        print("The number is not even")
+
+main()

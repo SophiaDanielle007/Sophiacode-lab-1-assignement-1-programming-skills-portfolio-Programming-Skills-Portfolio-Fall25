@@ -7,6 +7,13 @@ Write a program that simulates a password entry system. The correct password is 
 2. Use a while loop to repeatedly ask the user for the password until the correct one is entered.
 3. Output an appropriate message when the correct password is entered.
 
+password=int(input("Enter Password: "))
+
+while password !=12345:
+    password=int(input("Enter Password Again: "))
+else:
+    print("Entry permitted")
+
 ### Optional Requirements:
 
 Modify the program to include a maximum of 5 password attempts. If the user enters the wrong password, inform them of the remaining attempts. If the maximum number of attempts is reached, inform the user that the authorities have been alerted.

@@ -7,3 +7,8 @@ In this exercise, you will create and work with integer variables, perform arith
 2. Declare a second variable and initialize it with the integer value `10`.
 3. Declare a third variable that stores the sum of first two numbers.
 4. Print the value of the sum to the console.
+
+value1=8
+value2=10
+sum=value1+value2
+print(sum)

@@ -8,3 +8,22 @@ in each case.
 * Write a loop that counts down from 50 to 10 in decrements of 2.
 * Write a loop that counts up from 100 to 200 in increments of 5.
 *You may include all loops in a single project*
+
+for x in range(50):
+    print(x)
+print()
+
+for z in range(50,-1,-1):
+    print(z)
+print()
+
+for y in range(30,50):
+    print(y)
+print()
+
+for a in range(50,10,-2):
+    print(a)
+print()
+
+for b in range(100,200,5):
+    print(b)
